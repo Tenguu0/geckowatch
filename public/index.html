@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeckoWatch — Autonomous Solana Wallet Watchdog</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🐸 GeckoWatch</h1>
+  <p class="tagline">An autonomous watchdog for your Solana wallet — it watches on its own,
+  flags what matters, and every number is traceable to its source.</p>
+</header>
+
+<main>
+  <section class="card" id="watch-card">
+    <h2>Watch a wallet</h2>
+    <p class="muted">Read-only. GeckoWatch never asks for a private key and never moves funds.
+    It only reads public onchain balances and CoinGecko market data.</p>
+    <form id="watch-form">
+      <input id="wallet-input" type="text" placeholder="Solana wallet address…" autocomplete="off" spellcheck="false">
+      <button type="submit">Watch</button>
+      <button type="button" id="run-btn" title="Run a cycle now">Run now</button>
+    </form>
+    <p class="muted" id="status-line">Loading…</p>
+  </section>
+
+  <section class="card" id="summary-card" hidden>
+    <h2>Portfolio</h2>
+    <div class="big" id="total-usd">—</div>
+    <div id="total-change">—</div>
+    <p class="muted" id="snapshot-meta">—</p>
+    <table id="holdings-table">
+      <thead><tr><th>Token</th><th>Amount</th><th>Price</th><th>24h</th><th>Value</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card" id="alerts-card" hidden>
+    <h2>Alerts</h2>
+    <ul id="alerts-list"></ul>
+  </section>
+
+  <section class="card" id="brief-card" hidden>
+    <h2 id="brief-title">Latest brief</h2>
+    <div id="brief-body"></div>
+    <h3>Sources</h3>
+    <ul id="brief-sources"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>
+  · Onchain data via Solana JSON-RPC · Built for the Long Tail hackathon (AI Agents track)</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

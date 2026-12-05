@@ -1,0 +1,1 @@
+{"description":"GeckoWatch — autonomous Solana wallet watchdog agent powered by CoinGecko API (Long Tail hackathon, AI Agents track)","engines":{"node":">=20"},"license":"MIT","main":"server.js","name":"geckowatch","scripts":{"dev":"node --watch server.js","start":"node server.js","test":"node --test test/agent.test.js"},"type":"module","version":"0.1.0"}
