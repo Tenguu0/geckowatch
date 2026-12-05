@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s0.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s1.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s2.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s3.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s4.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s5.mp4'
+file '/home/hatch/workspace/hackathons/long-tail/geckowatch/docs/segments/s6.mp4'
