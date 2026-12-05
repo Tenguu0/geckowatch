@@ -94,7 +94,7 @@ export function evaluateSnapshot(snapshot, prevSnapshot, policies = {}) {
           type: 'CONCENTRATION',
           severity: share >= 80 ? 'high' : 'medium',
           token: t.symbol,
-          title: `${t.symbol} is ${share.toFixed(0)}% of the portfolio`,
+          title: `${t.symbol} is ${share.toFixed(1)}% of the portfolio`,
           message:
             `${t.symbol} ($${fmtUsd(t.usdValue)}) is ${share.toFixed(1)}% of the ` +
             `total $${fmtUsd(total)}. A single-token portfolio moves with one asset.`,

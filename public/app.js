@@ -59,10 +59,13 @@ function render(data) {
       typeof t.change24h === 'number'
         ? `<span class="${t.change24h < 0 ? 'down' : 'up'}">${t.change24h >= 0 ? '+' : ''}${t.change24h.toFixed(1)}%</span>`
         : '—';
+    // Unpriced tokens show "—", not $0.00: their value is unknown, not zero.
+    const priceCell = t.identified ? fmtUsd(t.usdPrice) : '—';
+    const valueCell = t.identified ? fmtUsd(t.usdValue) : '—';
     tr.innerHTML =
       `<td>${name}<br><span class="muted">${t.name || ''}${t.identified ? '' : ' (unpriced)'}</span></td>` +
-      `<td>${fmtNum(t.amount)}</td><td>${fmtUsd(t.usdPrice)}</td><td>${change}</td>` +
-      `<td>${fmtUsd(t.usdValue)}</td>`;
+      `<td>${fmtNum(t.amount)}</td><td>${priceCell}</td><td>${change}</td>` +
+      `<td>${valueCell}</td>`;
     tbody.appendChild(tr);
   }
   if (!rows.length) {

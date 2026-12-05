@@ -131,8 +131,13 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, async () => {
   console.log(`[geckowatch] dashboard at http://localhost:${PORT}`);
+  // Resume watching the wallet from the last saved state, if any.
+  if (!wallet) {
+    const prev = await loadState().catch(() => null);
+    if (prev?.wallet) wallet = prev.wallet;
+  }
   console.log(`[geckowatch] cycle every ${CYCLE_MINUTES} min; wallet: ${wallet || '(none yet — paste one in the dashboard)'}`);
   if (wallet) void cycle('startup');
   scheduleLoop();
