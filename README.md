@@ -26,7 +26,10 @@ traceable to its source**.
 
 ## Demo
 
-Live demo video (≤ 3 min): _link added at submit time — see below_.
+Demo video (102 s, 1280×720, no audio): [`docs/demo.mp4`](docs/demo.mp4) —
+title → SOL −14.9% in 24h → live dashboard → alerts + "why did it move" brief
+→ a real agent cycle in the terminal → how it works. A public
+YouTube/Loom link is added here at submit time.
 
 Screenshots:
 
